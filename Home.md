@@ -1,4 +1,4 @@
-# Wiki pour regrouper la documentation des différents projets !
+## Wiki pour regrouper la documentation des différents projets !
 
 Tuto & Cours 
 * [Tuto débutant Machine learning](https://machinelearningmastery.com/machine-learning-in-python-step-by-step)
